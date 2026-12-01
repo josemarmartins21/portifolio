@@ -273,15 +273,7 @@ html {
     }
 
     div.experiencia, div.formacao {
-        @apply rounded-[14px] border-2 flex flex-col gap-2 justify-center sm:justify-between items-center border-blue-900 h-60 md:w-[360px] w-8/10 sm:py-6 transition duration-600 md:cursor-pointer;
-    }
-
-    .formacao {
-        @apply md:hover:bg-yellow-900 md:hover:border-yellow-900;
-    }
-
-    .experiencia {
-        @apply md:hover:bg-blue-900;
+        @apply rounded-[14px] border-2 flex flex-col gap-2 justify-center sm:justify-between items-center border-blue-900 h-60 md:w-[360px] w-8/10 sm:py-6;
     }
 
     .experiencia h3, .experiencia i, 

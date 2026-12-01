@@ -1467,11 +1467,6 @@ html {
     border-style: var(--tw-border-style);
     border-width: 2px;
     border-color: var(--color-blue-900);
-    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
-    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
-    transition-duration: var(--tw-duration, var(--default-transition-duration));
-    --tw-duration: 600ms;
-    transition-duration: 600ms;
     @media (width >= 40rem) {
       justify-content: space-between;
     }
@@ -1480,34 +1475,6 @@ html {
     }
     @media (width >= 48rem) {
       width: 360px;
-    }
-    @media (width >= 48rem) {
-      cursor: pointer;
-    }
-  }
-  .formacao {
-    @media (width >= 48rem) {
-      &:hover {
-        @media (hover: hover) {
-          border-color: var(--color-yellow-900);
-        }
-      }
-    }
-    @media (width >= 48rem) {
-      &:hover {
-        @media (hover: hover) {
-          background-color: var(--color-yellow-900);
-        }
-      }
-    }
-  }
-  .experiencia {
-    @media (width >= 48rem) {
-      &:hover {
-        @media (hover: hover) {
-          background-color: var(--color-blue-900);
-        }
-      }
     }
   }
   .experiencia h3, .experiencia i, .formacao h3, .formacao i {
